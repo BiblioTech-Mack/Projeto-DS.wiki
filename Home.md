@@ -1,1 +1,74 @@
-teste
+# Projeto-DS
+Projeto para a disciplina de Desenvolvimento de Sistemas I do 2º semestre de Sistemas de Informação - Universidade Presbiteriana Mackenzie.
+
+**Integrantes:**
+- Geovanna da Silva Lima - 10420059
+- Isabella Sofia Martins - 10420398
+- Isadora Caetano Brandão de Sousa - 10420646
+- Letícia Santiago da Silva - 10420655
+
+## Sumário
+1. [Problema e justificativa](#1-problema-e-justificativa)
+2. [Proposta](#2-proposta)
+3. [Clientes, usuários e demais envolvidos](#3-clientes-usuários-e-demais-envolvidos)
+4. [Critérios de qualidade](#4-critérios-de-qualidade)
+5. [Riscos](#5-riscos)
+6. [Canvas](#6-canvas)
+
+## 1. Problema e justificativa
+Na última década o estado de São Paulo passa por um significativo impasse literário: o desinteresse da população em frequentar livrarias físicas e o fechamento destas.
+
+Conforme o jornal "O Estado de São Paulo" as bibliotecas vem sofrendo com a baixa visibilidade do público brasileiro.
+> Em dez anos, a consulta aos livros nas bibliotecas paulistanas caiu 70% – de 2,3 milhões em 2007 para 733 mil em 2016, conforme dados tabulados pelo Estado e obtidos em relatórios do Sistema Municipal de Bibliotecas. A administração municipal espera que, com a mudança no horário e outras melhorias consiga ampliar em até 50% o público das bibliotecas municipais.
+
+Dentre as possíveis problemáticas, cabe afirmar que a falta de tempo para deslocamento até as livrarias, a incerteza de que o leitor irá encontrar o livro desejado e as idas até o estabelecimento para a revalidação do empréstimo são fortes propulsores.
+
+## 2. Proposta
+A partir dessa problemática, a Bibliotech é um software comercial que visa tornar a leitura mais acessível para a população de São Paulo, conectando os leitores às bibliotecas mais próximas e tornando um processo simplificado para a renovação e empréstimos de livros.
+
+### 2.1. Encontre a sua biblioteca
+Os leitores terão a ferramenta de achar a biblioteca mais próxima da sua localização, possibilitando o acesso simples a uma enorme gama de livros.
+
+### 2.2. Catálogo digital de livros
+Os usuários podem explorar vários livros disponíveis nas bibliotecas cadastradas no aplicativo.
+
+### 2.3. Renovação e reserva online
+Proporcionamos a facilidade de renovar empréstimos e fazer reservas diretamente pelo aplicativo.
+
+## 3. Clientes, usuários e demais envolvidos
+A partir da ideia elaborada temos como cliente, usuário e demais envolvidos:
+
+### 3.1. Clientes:
+* Bibliotecas municipais de São Paulo: São os principais clientes da BiblioTech, pois serão os responsáveis por adotar e integrar o software em suas operações.
+* Órgãos públicos: As instituições governamentais que gerenciam as bibliotecas municipais, como secretarias de cultura e educação, também são clientes indiretos, pois têm interesse no aumento do acesso à leitura.
+
+### 3.2. Usuários:
+* Leitores: São indivíduos que buscam acesso simplificado à leitura, seja para estudo, entretenimento ou pesquisa.
+* Funcionários das bibliotecas: São os responsáveis pela administração e operação do sistema, necessitando de treinamento e suporte para utilizar o software.
+
+### 3.3. Demais Envolvidos:
+* Comunidade: A população em geral de São Paulo é impactada, pois terá maior acesso à leitura e cultura.
+* Autores e editoras: Aumento no acesso aos livros pode implicar em maior divulgação e venda de obras, beneficiando os escritores e as empresas editoriais.
+* Desenvolvedores e equipe técnica: São os responsáveis pela criação, manutenção e atualização do software.
+
+## 4. Critérios de qualidade
+Alguns critérios observados são:
+
+1. Usabilidade: O software deve ser intuitivo e fácil de usar para os usuários, garantindo uma experiência agradável e eficiente.
+2. Confiabilidade: O sistema deve operar de forma consistente e sem falhas, garantindo que os usuários possam acessar as funcionalidades sempre que necessário.
+3. Segurança: É fundamental garantir a proteção dos dados pessoais dos usuários, bem como a segurança dos empréstimos realizadas pelo aplicativo.
+4. Performance: O software deve ser rápido e responsivo, garantindo tempos de resposta curtos e eficiência no acesso aos recursos.
+5. Integração: O produto deve ser capaz de integrar-se facilmente aos sistemas existentes das bibliotecas.
+
+## 5. Riscos
+Através de uma análise, identificamos que alguns riscos podem ocorrer, são eles:
+
+1. Resistência: Pode haver resistência por parte das bibliotecas em adotar o novo software devido a questões de mudança organizacional e falta de familiaridade com a tecnologia.
+2. Integração complexa: A integração com os sistemas existentes das bibliotecas pode apresentar desafios técnicos e atrasos no desenvolvimento, dificultando a entrega dentro do prazo.
+3. Requisitos de usuários não atendidos: Falha na compreensão dos requisitos dos usuários pode levar a um produto final que não atende às expectativas e necessidades do público-alvo.
+4. Competição no Mercado: A concorrência de outros produtos similares pode afetar a aceitação e adoção da BiblioTech no mercado, exigindo estratégias de marketing e diferenciação eficazes.
+
+## 6. Canvas
+Neste Canvas, visualizamos o esquema do nosso projeto que visa otimizar a interação entre leitores e bibliotecas mediante uma solução baseada em tecnologia comercial, este esquema visual destaca a integração do software com os sistemas existentes das bibliotecas. Ao alinhar as necessidades dos usuários com as capacidades tecnológicas pretendemos tornar as experiências de leitura mais eficientes e acessíveis.
+
+![canvas1329155-1_page-0001](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/f5582876-85cc-4f5e-a3e9-6ba14b20dc6a)
