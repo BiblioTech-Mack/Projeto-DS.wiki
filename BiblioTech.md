@@ -13,6 +13,7 @@ Projeto para a disciplina de Desenvolvimento de Sistemas I do 2º semestre de Si
 4. [Critérios de qualidade](#4-critérios-de-qualidade)
 5. [Riscos](#5-riscos)
 6. [Canvas](#6-canvas)
+7. [Diagrama de Caso de Uso](#7-diagrama-de-caso-de-uso)
 
 ## 1. Problema e justificativa
 Na última década o estado de São Paulo passa por um significativo impasse literário: o desinteresse da população em frequentar livrarias físicas e o fechamento destas.
@@ -71,3 +72,10 @@ Através de uma análise, identificamos que alguns riscos podem ocorrer, são el
 Neste Canvas, visualizamos o esquema do nosso projeto que visa otimizar a interação entre leitores e bibliotecas mediante uma solução baseada em tecnologia comercial, este esquema visual destaca a integração do software com os sistemas existentes das bibliotecas. Ao alinhar as necessidades dos usuários com as capacidades tecnológicas pretendemos tornar as experiências de leitura mais eficientes e acessíveis.
 
 ![canvas1329155-1_page-0001](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/f5582876-85cc-4f5e-a3e9-6ba14b20dc6a)
+
+## 7. Diagrama de Caso de Uso
+Segundo Guedes (2018), um DCU apresenta uma linguagem de fácil compreensão, fazendo com que todos entendam o funcionamento de um sistema. Além disso, um DCU é utilizado na análise de requisitos e funcionalidades de um sistema, sendo um modelo de orientação em seu desenvolvimento. Posto isto, o seguinte DCU foi construído para auxiliar nesses aspectos.
+
+![Bibliotech_DCU](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/974f1a8e-cc14-48c6-b04b-00fc7ebb5e7f)
+
+### 7.1. Especificação do Caso de Uso
