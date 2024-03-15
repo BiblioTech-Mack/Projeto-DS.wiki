@@ -24,7 +24,7 @@ Conforme o jornal "O Estado de São Paulo" as bibliotecas vem sofrendo com a bai
 Dentre as possíveis problemáticas, cabe afirmar que a falta de tempo para deslocamento até as livrarias, a incerteza de que o leitor irá encontrar o livro desejado e as idas até o estabelecimento para a revalidação do empréstimo são fortes propulsores.
 
 ## 2. Proposta
-A partir dessa problemática, a Bibliotech é um software comercial que visa tornar a leitura mais acessível para a população de São Paulo, conectando os leitores às bibliotecas mais próximas e tornando um processo simplificado para a renovação e empréstimos de livros.
+A partir dessa problemática, a BiblioTech é um software comercial que visa tornar a leitura mais acessível para a população de São Paulo, conectando os leitores às bibliotecas mais próximas e tornando um processo simplificado para a renovação e empréstimos de livros.
 
 ### 2.1. Encontre a sua biblioteca
 Os leitores terão a ferramenta de achar a biblioteca mais próxima da sua localização, possibilitando o acesso simples a uma enorme gama de livros.
@@ -79,3 +79,11 @@ Segundo Guedes (2018), um DCU apresenta uma linguagem de fácil compreensão, fa
 ![Bibliotech_DCU](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/974f1a8e-cc14-48c6-b04b-00fc7ebb5e7f)
 
 ### 7.1. Especificação do Caso de Uso
+A Especificação do Caso de Uso descreve as interações entre os atores e o sistema, mostrando as funcionalidades específicas que o sistema deve fornecer para atender às necessidades dos usuários. Na BiblioTech desempenha um papel fundamental na definição clara e precisa das operações que serão realizadas pelos usuários através da plataforma. Dessa forma temos as seguintes especificações:
+
+a) Especificação do Caso de Uso - UC01
+a) Especificação do Caso de Uso - UC01
+a) Especificação do Caso de Uso - UC01
+a) Especificação do Caso de Uso - UC01
+a) Especificação do Caso de Uso - UC01
+a) Especificação do Caso de Uso - UC01
