@@ -82,8 +82,55 @@ Segundo Guedes (2018), um DCU apresenta uma linguagem de fácil compreensão, fa
 A Especificação do Caso de Uso descreve as interações entre os atores e o sistema, mostrando as funcionalidades específicas que o sistema deve fornecer para atender às necessidades dos usuários. Na BiblioTech desempenha um papel fundamental na definição clara e precisa das operações que serão realizadas pelos usuários através da plataforma. Dessa forma temos as seguintes especificações:
 
 a) Especificação do Caso de Uso - UC01
-a) Especificação do Caso de Uso - UC01
-a) Especificação do Caso de Uso - UC01
-a) Especificação do Caso de Uso - UC01
-a) Especificação do Caso de Uso - UC01
-a) Especificação do Caso de Uso - UC01
+
+![image](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/4016f923-55bf-49af-975c-1636fa5681dd)
+
+b) Especificação do Caso de Uso - UC02
+
+![image](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/568f7440-14cc-47ca-a62a-d16c98abca6e)
+
+c) Especificação do Caso de Uso - UC03
+
+![image](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/98f7c11a-a9b4-4fdf-8f8b-55a4c17b298f)
+
+d) Especificação do Caso de Uso - UC04
+
+![image](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/b09a9401-660d-4480-bf7e-abd0959f9d16)
+
+e) Especificação do Caso de Uso - UC05
+
+![image](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/cfd0c4f5-63ca-4562-93b5-c02721a38050)
+
+f) Especificação do Caso de Uso - UC06
+
+![image](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/37da8e69-f881-4b44-999a-0cc31dea2407)
+
+g) Especificação do Caso de Uso - UC07
+
+![image](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/38f7a425-2d5b-4211-8202-926e4df204aa)
+
+h) Especificação do Caso de Uso - UC08
+
+![image](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/a34441be-2978-4276-a8e0-b3dd0234f889)
+
+i) Especificação do Caso de Uso - UC09
+
+![image](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/d282dc83-05b3-496f-b4e6-de42f4e09579)
+
+j) Especificação do Caso de Uso - UC10
+
+![image](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/001a3fba-9d7b-4fee-bb41-830c48fcf833)
+
+k) Especificação do Caso de Uso - UC11
+
+![image](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/5d6e0cb6-a7e4-49af-8bb0-7e760215dfe2)
+
+![image](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/19e3e3cc-8ea0-4981-b277-9a66ab6f6195)
+
+l) Especificação do Caso de Uso - UC12
+
+![image](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/fed65679-7a28-4352-be3f-d716af99b53e)
+
+![image](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/0192eea4-271f-49f7-92c2-475953961faf)
+
+
