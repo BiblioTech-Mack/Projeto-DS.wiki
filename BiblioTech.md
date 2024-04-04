@@ -14,7 +14,8 @@ Projeto para a disciplina de Desenvolvimento de Sistemas I do 2º semestre de Si
 5. [Riscos](#5-riscos)
 6. [Canvas](#6-canvas)
 7. [Diagrama de Caso de Uso](#7-diagrama-de-caso-de-uso)
-8. [Referências](#8-referências)
+8. [Diagrama de Classes](#8-diagrama-de-classes)
+9. [Referências](#9-referências)
 
 ## 1. Problema e justificativa
 Na última década o estado de São Paulo passa por um significativo impasse literário: o desinteresse da população em frequentar livrarias físicas e o fechamento destas.
@@ -134,6 +135,13 @@ l) Especificação do Caso de Uso - UC12
 
 ![image](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/0192eea4-271f-49f7-92c2-475953961faf)
 
-## 8. Referências
+## 8. Diagrama de Classes
+De acordo com Martin (2003), um Diagrama de Classes representa os tipos (classes) de objetos de um sistema, trazendo as propriedades, funcionalidades e relacionamentos dos objetos, representa visualmente o código do sistema. Dessa forma, o Diagrama de Classes foi construído pensado no projeto BiblioTech.
+
+![image](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/3d4e0345-2fec-4ffe-b2fb-de9d5d823fd3)
+
+## 9. Referências
+FOWLER, Martin. 2003. **UML Distilled: A Brief Guide to the Standard Object Modeling Language**. 3rd ed. Addison-Wesley Professional.
+
 GUEDES, Gilleanes Thorwald Araujo. **UML 2 - Uma Abordagem Prática**. São Paulo, SP, Brasil: Novatec Editora Ltda., 2018.
 
