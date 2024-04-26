@@ -15,7 +15,8 @@ Projeto para a disciplina de Desenvolvimento de Sistemas I do 2º semestre de Si
 6. [Canvas](#6-canvas)
 7. [Diagrama de Caso de Uso](#7-diagrama-de-caso-de-uso)
 8. [Diagrama de Classes](#8-diagrama-de-classes)
-9. [Referências](#9-referências)
+9. [Diagrama de Sequência](#9-diagrama-de-sequência)
+10. [Referências](#9-referências)
 
 ## 1. Problema e justificativa
 Na última década o estado de São Paulo passa por um significativo impasse literário: o desinteresse da população em frequentar livrarias físicas e o fechamento destas.
@@ -140,7 +141,12 @@ De acordo com Martin (2003), um Diagrama de Classes representa os tipos (classes
 
 ![image](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/3d4e0345-2fec-4ffe-b2fb-de9d5d823fd3)
 
-## 9. Referências
+## 9. Diagrama de Sequência
+Os diagramas de sequência, trazem elementos essenciais de representações visuais das interações entre objetos para o desenvolvimento de sistemas orientados a objetos, facilitando a modelagem e entendimento do comportamento dinâmico do sistema de software (GUEDES, 2018). A partir desse princípio, o seguinte diagrama foi criado.
+
+![ds_page-0001](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/b2d26f71-0303-4053-a470-6191ed834a71)
+
+## 10. Referências
 FOWLER, Martin. 2003. **UML Distilled: A Brief Guide to the Standard Object Modeling Language**. 3rd ed. Addison-Wesley Professional.
 
 GUEDES, Gilleanes Thorwald Araujo. **UML 2 - Uma Abordagem Prática**. São Paulo, SP, Brasil: Novatec Editora Ltda., 2018.
