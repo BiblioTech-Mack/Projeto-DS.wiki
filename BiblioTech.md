@@ -79,7 +79,7 @@ Neste Canvas, visualizamos o esquema do nosso projeto que visa otimizar a intera
 ## 7. Diagrama de Caso de Uso
 Segundo Guedes (2018), um DCU apresenta uma linguagem de fácil compreensão, fazendo com que todos entendam o funcionamento de um sistema. Além disso, um DCU é utilizado na análise de requisitos e funcionalidades de um sistema, sendo um modelo de orientação em seu desenvolvimento. Posto isto, o seguinte DCU foi construído para auxiliar nesses aspectos.
 
-![Bibliotech_DCU](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/974f1a8e-cc14-48c6-b04b-00fc7ebb5e7f)
+![DCU](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/1fb7a6d6-7827-4c70-a9ac-5d26bf05fcc8)
 
 ### 7.1. Especificação do Caso de Uso
 A Especificação do Caso de Uso descreve as interações entre os atores e o sistema, mostrando as funcionalidades específicas que o sistema deve fornecer para atender às necessidades dos usuários. Na BiblioTech desempenha um papel fundamental na definição clara e precisa das operações que serão realizadas pelos usuários através da plataforma. Dessa forma temos as seguintes especificações:
@@ -139,7 +139,7 @@ l) Especificação do Caso de Uso - UC12
 ## 8. Diagrama de Classes
 De acordo com Martin (2003), um Diagrama de Classes representa os tipos (classes) de objetos de um sistema, trazendo as propriedades, funcionalidades e relacionamentos dos objetos, representa visualmente o código do sistema. Dessa forma, o Diagrama de Classes foi construído pensado no projeto BiblioTech.
 
-![image](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/3d4e0345-2fec-4ffe-b2fb-de9d5d823fd3)
+![DC](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/d1c828dd-315c-46ea-a0f1-24e68c9761e1)
 
 ## 9. Diagrama de Sequência
 Os diagramas de sequência, trazem elementos essenciais de representações visuais das interações entre objetos para o desenvolvimento de sistemas orientados a objetos, facilitando a modelagem e entendimento do comportamento dinâmico do sistema de software (GUEDES, 2018). A partir desse princípio, o seguinte diagrama foi criado.
