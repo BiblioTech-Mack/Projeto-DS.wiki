@@ -150,6 +150,8 @@ Os diagramas de sequência, trazem elementos essenciais de representações visu
 ## 10. Diagrama de Atividade
 Os Diagramas de Atividade oferecem uma representação visual poderosa para modelar o fluxo de controle em sistemas de software, proporcionando aos designers e desenvolvedores uma compreensão clara e abrangente das interações entre usuários e sistemas (CONTE, 2018; SILVA, 2018; VALENTIM, 2018). Nesse capítulo, analisamos as diretrizes de usabilidade do projeto BiblioTech para a criação do Diagrama de Atividade.
 
+![DCU](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/7fb6e41d-0ad4-43e8-b1f6-aba1b805b1dd)
+
 ## 11. Referências
 FOWLER, Martin. 2003. **UML Distilled: A Brief Guide to the Standard Object Modeling Language**. 3rd ed. Addison-Wesley Professional.
 
