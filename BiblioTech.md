@@ -16,7 +16,8 @@ Projeto para a disciplina de Desenvolvimento de Sistemas I do 2º semestre de Si
 7. [Diagrama de Caso de Uso](#7-diagrama-de-caso-de-uso)
 8. [Diagrama de Classes](#8-diagrama-de-classes)
 9. [Diagrama de Sequência](#9-diagrama-de-sequência)
-10. [Referências](#9-referências)
+10. [Diagrama de Atividade](#10-diagrama-de-atividade)
+11. [Referências](#11-referências)
 
 ## 1. Problema e justificativa
 Na última década o estado de São Paulo passa por um significativo impasse literário: o desinteresse da população em frequentar livrarias físicas e o fechamento destas.
@@ -146,8 +147,13 @@ Os diagramas de sequência, trazem elementos essenciais de representações visu
 
 ![ds_page-0001](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/b2d26f71-0303-4053-a470-6191ed834a71)
 
-## 10. Referências
+## 10. Diagrama de Atividade
+Os Diagramas de Atividade oferecem uma representação visual poderosa para modelar o fluxo de controle em sistemas de software, proporcionando aos designers e desenvolvedores uma compreensão clara e abrangente das interações entre usuários e sistemas (CONTE, 2018; SILVA, 2018; VALENTIM, 2018). Nesse capítulo, analisamos as diretrizes de usabilidade do projeto BiblioTech para a criação do Diagrama de Atividade.
+
+## 11. Referências
 FOWLER, Martin. 2003. **UML Distilled: A Brief Guide to the Standard Object Modeling Language**. 3rd ed. Addison-Wesley Professional.
 
 GUEDES, Gilleanes Thorwald Araujo. **UML 2 - Uma Abordagem Prática**. São Paulo, SP, Brasil: Novatec Editora Ltda., 2018.
+
+SILVA, Williamson; COSTA VALENTIM, Natasha M.; CONTE, Tayana. Projetando diagramas de atividade visando a usabilidade de aplicações interativas. In: Proceedings of the 13th Brazilian Symposium on Human Factors in Computing Systems. 2014. p. 349-352.
 
