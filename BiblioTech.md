@@ -17,7 +17,8 @@ Projeto para a disciplina de Desenvolvimento de Sistemas I do 2º semestre de Si
 8. [Diagrama de Classes](#8-diagrama-de-classes)
 9. [Diagrama de Sequência](#9-diagrama-de-sequência)
 10. [Diagrama de Atividade](#10-diagrama-de-atividade)
-11. [Referências](#11-referências)
+11. [Diagrama de Transição de Estado](#11-diagrama-de-transição-de-estado)
+12. [Referências](#12-referências)
 
 ## 1. Problema e justificativa
 Na última década o estado de São Paulo passa por um significativo impasse literário: o desinteresse da população em frequentar livrarias físicas e o fechamento destas.
@@ -152,7 +153,10 @@ Os Diagramas de Atividade oferecem uma representação visual poderosa para mode
 
 ![DCU](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/7fb6e41d-0ad4-43e8-b1f6-aba1b805b1dd)
 
-## 11. Referências
+## 11. Diagrama de Transição de Estado
+Segundo Gilleanes (2018), um Diagrama de Transição de Estado oferece uma representação visual que modela o comportamento dinâmico de sistemas que mudam de estado ao longo do tempo. Ao explorar o projeto BiblioTech e os conceitos fundamentais projetamos o seguinte diagrama, agregando valor tanto à análise quanto ao desenvolvimento do sistema.
+
+## 12. Referências
 FOWLER, Martin. 2003. **UML Distilled: A Brief Guide to the Standard Object Modeling Language**. 3rd ed. Addison-Wesley Professional.
 
 GUEDES, Gilleanes Thorwald Araujo. **UML 2 - Uma Abordagem Prática**. São Paulo, SP, Brasil: Novatec Editora Ltda., 2018.
