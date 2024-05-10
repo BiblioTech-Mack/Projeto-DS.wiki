@@ -151,7 +151,7 @@ Os diagramas de sequência, trazem elementos essenciais de representações visu
 ## 10. Diagrama de Atividade
 Os Diagramas de Atividade oferecem uma representação visual poderosa para modelar o fluxo de controle em sistemas de software, proporcionando aos designers e desenvolvedores uma compreensão clara e abrangente das interações entre usuários e sistemas (CONTE, 2018; SILVA, 2018; VALENTIM, 2018). Nesse capítulo, analisamos as diretrizes de usabilidade do projeto BiblioTech para a criação do Diagrama de Atividade.
 
-![DCU](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/7fb6e41d-0ad4-43e8-b1f6-aba1b805b1dd)
+![DCU (2)](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/caec30ba-684c-42c2-8f02-849557233d71)
 
 ## 11. Diagrama de Transição de Estado
 Segundo Gilleanes (2018), um Diagrama de Transição de Estado oferece uma representação visual que modela o comportamento dinâmico de sistemas que mudam de estado ao longo do tempo. Ao explorar o projeto BiblioTech e os conceitos fundamentais projetamos o seguinte diagrama, agregando valor tanto à análise quanto ao desenvolvimento do sistema.
