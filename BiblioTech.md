@@ -156,6 +156,8 @@ Os Diagramas de Atividade oferecem uma representação visual poderosa para mode
 ## 11. Diagrama de Transição de Estado
 Segundo Gilleanes (2018), um Diagrama de Transição de Estado oferece uma representação visual que modela o comportamento dinâmico de sistemas que mudam de estado ao longo do tempo. Ao explorar o projeto BiblioTech e os conceitos fundamentais projetamos o seguinte diagrama, agregando valor tanto à análise quanto ao desenvolvimento do sistema.
 
+![Diagrama de Transição de Estados (1)](https://github.com/BiblioTech-Mack/Projeto-DS/assets/71272198/dcef7def-efc2-4c45-a87e-5320d0878347)
+
 ## 12. Referências
 FOWLER, Martin. 2003. **UML Distilled: A Brief Guide to the Standard Object Modeling Language**. 3rd ed. Addison-Wesley Professional.
 
